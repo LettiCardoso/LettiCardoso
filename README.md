@@ -23,7 +23,7 @@
   <h2 style="color: #ffb6c1;">˚ ✦ · 🎀  Minhas Redes  🎀 · ✦ ˚</h2>
   <!-- Badge Instagram Pastel -->
   <a href="https://instagram.com/lettiyz" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-FFD1DC?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  
   </a>
   <!-- Badge LinkedIn Pastel -->
   <a href="https://linkedin.com/in/letti-cardoso" target="_blank">
@@ -33,7 +33,7 @@
 
 <div align="center">
   <!-- Seu novo divisor de estrelinha branca -->
-  <img src="https://media.tenor.com/HvhDUVEICesAAAAi/white-star.gif" width="500px" />
+  
 </div>
 
 <div align="center">
@@ -46,7 +46,7 @@
 
 <div align="center">
   <!-- Seu novo divisor de estrelinha branca -->
-  <img src="https://media.tenor.com/HvhDUVEICesAAAAi/white-star.gif" width="500px" />
+ 
 </div>
 
 <div align="center">
